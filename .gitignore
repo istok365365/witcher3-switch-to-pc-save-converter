@@ -1,0 +1,32 @@
+.DS_Store
+Thumbs.db
+
+__pycache__/
+*.py[cod]
+.python-version
+.venv/
+venv/
+env/
+
+# Real save data should never be committed.
+*.sav
+*.req
+*.bin
+*.png
+
+# Allow documentation images later if needed.
+!docs/**/*.png
+
+# Keep the public input/output folders, but ignore user-provided contents.
+input/**
+!input/
+!input/.gitkeep
+
+output/**
+!output/
+!output/.gitkeep
+
+# Common private working folders from local conversion experiments.
+switch save/
+pc save folder/
+converted*/
