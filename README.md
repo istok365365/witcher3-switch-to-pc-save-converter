@@ -41,17 +41,21 @@ Manual.example.req
 
 ## Command-Line Usage
 
-If you prefer using a terminal, run this from the repository root:
+The launcher files are recommended for most users. Use these commands only if you want to run the Python script directly.
+
+On macOS or Linux, run this from the repository root:
 
 ```bash
 python3 convert_witcher3_switch_to_pc.py
 ```
 
-On Windows, use:
+On Windows, run this from the repository root:
 
 ```powershell
 python .\convert_witcher3_switch_to_pc.py
 ```
+
+Both commands do the same thing: read saves from `input/` and write converted files to `output/`. The only difference is the Python command and path style used by each operating system.
 
 ## Full Pipeline
 
