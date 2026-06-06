@@ -55,8 +55,6 @@ On Windows, run this from the repository root:
 python .\convert_witcher3_switch_to_pc.py
 ```
 
-Both commands do the same thing: read saves from `input/` and write converted files to `output/`. The only difference is the Python command and path style used by each operating system.
-
 ## Full Pipeline
 
 ### 1. Back Up Your Saves
